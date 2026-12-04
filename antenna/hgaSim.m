@@ -36,7 +36,7 @@ consts = load_consts;
 
 %% Inputs
 D         = 1.0;         % Dish diameter (m)  <-- design variable
-freq      = 8.475e9;     % Downlink frequency (Hz), X-band 8450-8500 MHz (lunar space research)
+freq      = 2.5e9;     % Downlink frequency (Hz), X-band 8450-8500 MHz (lunar space research)
 taper_dB  = -11;         % Edge taper: aperture field at the rim vs. centre (dB), <= 0
 surfRMS   = 0.25e-3;     % Reflector RMS surface error (m), sets the Ruze loss
 etaOther  = 0.85;        % Spillover * feed blockage * ohmic * mismatch, lumped
