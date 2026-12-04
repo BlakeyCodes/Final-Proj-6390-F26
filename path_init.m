@@ -13,6 +13,7 @@ addpath('power')
 addpath('radiation')
 addpath('thermals')
 addpath('antenna')
+addpath('math')
 
 
 % Replace with your path to mice here, found here:
