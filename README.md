@@ -38,6 +38,12 @@ Leap second and ephemeris info for use in SPICE.
 **plot**
 Plotting scripts for orbit visualizations, attitude error/vis, and anything else TBD
 
+**thermals**
+Single-node equilibrium temperature model of the s/c in lunar orbit.
+
+**antenna**
+`hgaSim.m`: one script that sizes the Earth-pointing high-gain dish from its diameter, then plots the radiation pattern and the diameter trade. See `antenna/README.md`.
+
 
 
 

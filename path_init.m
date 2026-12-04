@@ -12,7 +12,7 @@ addpath('ADCS')
 addpath('power')
 addpath('radiation')
 addpath('thermals')
-addpath('antenna')/usage
+addpath('antenna')
 
 
 % Replace with your path to mice here, found here:
